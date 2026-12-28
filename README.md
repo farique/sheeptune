@@ -55,3 +55,5 @@ xcodebuild test -scheme SheepTune -destination 'platform=macOS'
 ## License
 
 [MIT](LICENSE) © 2026 farique
+
+> Pull requests are disabled. If you’d like to make changes, please [fork SheepTune](https://github.com/farique/sheeptune/fork) and develop your own version.
