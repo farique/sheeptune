@@ -51,3 +51,7 @@ Run the [tests](SheepTuneTests) with <kbd>⌘</kbd> + <kbd>U</kbd> in Xcode or f
 ```sh
 xcodebuild test -scheme SheepTune -destination 'platform=macOS'
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 farique
